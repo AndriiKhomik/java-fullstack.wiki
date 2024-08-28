@@ -15,7 +15,7 @@ Pre pequirements:
 
   For starting application, please, download repository via SSH or HTTPS repository:
 
-[HTTPS](https://github.com/AndriiKhomik/java-fullstack.git) or [SSH](git@github.com:AndriiKhomik/java-fullstack.git)
+`https://github.com/AndriiKhomik/java-fullstack.git` or `git@github.com:AndriiKhomik/java-fullstack.git`
 
  and run:
 
