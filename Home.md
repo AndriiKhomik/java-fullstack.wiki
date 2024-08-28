@@ -13,10 +13,15 @@ Pre pequirements:
 - Docker >= 25
 - docker compose >= 2.27
 
-  For starting application, please, download repository via SSH or HTTPS repository:
+  For starting application, please, download repository:
 
-`https://github.com/AndriiKhomik/java-fullstack.git` or `git@github.com:AndriiKhomik/java-fullstack.git`
+HTTPS: `https://github.com/AndriiKhomik/java-fullstack.git`
+SSH: `git@github.com:AndriiKhomik/java-fullstack.git`
 
- and run:
+ cd to root folder of project and run:
 
   $\color{blue}{\textsf{docker compose up -d --build}}$
+
+### Manual setup
+Create docker containers for:
+* [Java backend](https://github.com/AndriiKhomik/java-fullstack/blob/dev/Dockerfile)
